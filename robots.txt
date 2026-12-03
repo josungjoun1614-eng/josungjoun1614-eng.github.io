@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://josungjoun1614-eng.github.io/sitemap.xml
+Sitemap: https://josungjoun1614-eng.github.io/suyanggwan-office/sitemap.xml
